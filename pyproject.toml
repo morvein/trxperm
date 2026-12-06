@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trxperm"
+version = "0.2.0"
+description = "TRON permission and cryptographic signer intelligence"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS :: MacOS X",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["httpx>=0.27,<1", "coincurve>=20,<22", "pycryptodome>=3.20,<4", "pydantic>=2.7,<3", "rich>=13.7,<15"]
+
+[project.scripts]
+trxperm = "trxperm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["trxperm*"]
+
+[tool.setuptools.package-data]
+"trxperm.storage" = ["schema.sql"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
