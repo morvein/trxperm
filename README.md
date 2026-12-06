@@ -211,3 +211,7 @@ A key's presence in a permission and its ability to authorize an action independ
 Indexing a large block range can take time and consume the provider's quota. Choose the range explicitly and check coverage before interpreting the results.
 
 See [Architecture and source references](docs/architecture.md) for implementation details and the project's verified official references.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
